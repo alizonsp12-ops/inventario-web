@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Inventario</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Inventario Electrónico</h1>
+
+    <table id="tabla">
+        <thead>
+            <tr>
+                <th>Clave</th>
+                <th>Descripción</th>
+                <th>Stock</th>
+                <th>Botoneras</th>
+                <th>Controles</th>
+                <th>Pzs utilizadas</th>
+                <th>Stock Actual</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>RES-330</td>
+                <td>Resistencia 330Ω</td>
+                <td contenteditable="true">0</td>
+                <td contenteditable="true">0</td>
+                <td contenteditable="true">0</td>
+                <td class="usadas">0</td>
+                <td class="actual">0</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <button onclick="agregarFila()">Agregar componente</button>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
